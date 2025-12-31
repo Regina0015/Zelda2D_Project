@@ -1,0 +1,27 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+*.csproj
+*.unityproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+.vscode/
+.idea/
+.DS_Store
+Assets\3DNPC_Characters
+Assets\2DRPK
+Assets\Palettes_FP
+Assets\KrishnaPalacio
+Assets\Cainos
+Assets\HealthHeartSystem
+Assets\Monsters Creatures Fantasy
