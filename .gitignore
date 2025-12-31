@@ -18,10 +18,10 @@ UserSettings/
 .vscode/
 .idea/
 .DS_Store
-Assets\3DNPC_Characters
-Assets\2DRPK
-Assets\Palettes_FP
-Assets\KrishnaPalacio
-Assets\Cainos
-Assets\HealthHeartSystem
-Assets\Monsters Creatures Fantasy
+Assets/Palettes_FP/**
+Assets/3DNPC_Characters/**
+Assets/2DRPK/**
+Assets/KrishnaPalacio/**
+Assets/Cainos/**
+Assets/HealthHeartSystem/**
+Assets/Monsters Creatures Fantasy/**
